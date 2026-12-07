@@ -24,6 +24,8 @@ An Android music player with gesture controls and in-app update checks. The publ
 
 **[Випуски Android / Android releases](https://github.com/serega250480-lgtm/ai-radio-ukraine-android/releases)** · [Огляд проєкту / Project overview](https://github.com/serega250480-lgtm/ai-radio-ukraine-android)
 
+<img src="https://raw.githubusercontent.com/serega250480-lgtm/ai-radio-ukraine-android/main/media/android-player-1.2.1.png" width="300" alt="AI Radio Ukraine v1.2.1: головний екран Android-плеєра">
+
 ## Дані й автоматизація / Data and automation
 
 [Power Query Portfolio](https://github.com/serega250480-lgtm/excel-power-query-portfolio): an Excel 365 project that cleans and joins sales, customer, and product data into a single analysis-ready table.
