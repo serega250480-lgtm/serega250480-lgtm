@@ -26,6 +26,14 @@ An Android music player with gesture controls and in-app update checks. The publ
 
 <img src="https://raw.githubusercontent.com/serega250480-lgtm/ai-radio-ukraine-android/main/media/android-player-1.2.1.png" width="300" alt="AI Radio Ukraine v1.2.1: головний екран Android-плеєра">
 
+### 3. WorldNewsUA · YouTube Shorts automation
+
+Python-проєкт, що перетворює україномовну новину на вертикальний ролик для YouTube Shorts: сценарій, озвучення, субтитри й монтаж.
+
+A Python workflow for producing narrated, subtitled YouTube Shorts. The case study covers Gemini/Ollama, voice generation and MoviePy rendering. A local MP4 export was verified at 1080 × 1920.
+
+**[Кейс проєкту / Case study](https://github.com/serega250480-lgtm/worldnewsua-portfolio)**
+
 ## Дані й автоматизація / Data and automation
 
 [Power Query Portfolio](https://github.com/serega250480-lgtm/excel-power-query-portfolio): an Excel 365 project that cleans and joins sales, customer, and product data into a single analysis-ready table.
