@@ -40,7 +40,7 @@ Telegram-бот для заявок: клієнт обирає послугу й
 
 A Python/aiogram workflow for taking service requests. The standalone browser demo shows validation, confirmation, a simulated spreadsheet row, and an owner notification.
 
-**[Кейс і демо / Case study and demo](https://github.com/serega250480-lgtm/telegram-client-requests-demo)**
+**[Відкрити демо / Live demo](https://serega250480-lgtm.github.io/telegram-client-requests-demo/)** · [Кейс / Case study](https://github.com/serega250480-lgtm/telegram-client-requests-demo)
 
 ## Дані й автоматизація / Data and automation
 
