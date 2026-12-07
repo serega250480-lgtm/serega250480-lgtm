@@ -42,6 +42,14 @@ A Python/aiogram workflow for taking service requests. The standalone browser de
 
 **[Відкрити демо / Live demo](https://serega250480-lgtm.github.io/telegram-client-requests-demo/)** · [Кейс / Case study](https://github.com/serega250480-lgtm/telegram-client-requests-demo)
 
+### 5. Etsy Market Intelligence · Product profitability dashboard
+
+Інтерактивне демо для порівняння товарів за прибутком і маржею: змінюй витрати, імпортуй CSV і зберігай рейтинг. Приклад використовує вигадані товари.
+
+A browser-only demo for comparing estimated per-item profit and margin. Change costs, import a local CSV, and export the top 10 or print a PDF report. No live marketplace data or credentials are required.
+
+**[Відкрити демо / Live demo](https://serega250480-lgtm.github.io/etsy-market-intelligence-demo/)** · [Кейс і код демо / Case study and demo code](https://github.com/serega250480-lgtm/etsy-market-intelligence-demo)
+
 ## Дані й автоматизація / Data and automation
 
 [Power Query Portfolio](https://github.com/serega250480-lgtm/excel-power-query-portfolio): an Excel 365 project that cleans and joins sales, customer, and product data into a single analysis-ready table.
